@@ -1,0 +1,6 @@
+venv/
+highway_env/
+__pycache__/
+*.pt
+*.mp4
+*.csv
